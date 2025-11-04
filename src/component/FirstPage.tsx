@@ -1,45 +1,4 @@
-// import heroImage from "../assets/images/hero image.png"
-// const FirstPage = () => {
-//     return (
-//         <div className="w-[1200px] h-[584px] m-auto">
-//             <div className='flex justify-between'>
-//                 <div className='w-[500px] h-[467px]'>
-//                     <div className="font-extrabold text-[36px] text-[#3B3950] text-left">
-//                         We do the work you stay
-//                         focused on your
-//                         <div>
-//                             customers.
-//                         </div>
 
-//                     </div>
-//                     <div>
-//                         <div className="w-[454px] h-[216px]">
-//                             <div className="font-normal text-[16px] text-[#797979] text-left">
-//                                 Awwwsome. is a digital agency passionate about storytelling, visual design, and technology. We collaborate with companies small to large around the world to help them engage their audiences and build brand awareness.
-//                             </div>
-//                             <div className="font-normal text-[16px] text-[#797979] text-left">
-//                                 Our team can create amazing web experiences, beginning with deep market research, practical strategies, and professional execution.
-
-//                             </div>
-//                         </div>
-
-//                         <div className="flex gap-2.5">
-//                             <button className="text-[16px] font-semibold bg-[#4E42D9] text-[#FFFFFF] w-[189px] h-[50px] rounded  py-4 px-[30px]">Explore Projects</button>
-//                             <button className="text-[16px] font-semibold bg-[#4E42D92E] text-[#4E42D9] w-[133px] h-[50px] rounded">About Us</button>
-//                         </div>
-//                     </div>
-//                     <div></div>
-//                 </div>
-//                 <div className='w-[578px] h-[584px]'>
-//                     <img src={heroImage} alt="heroImage" />
-//                 </div>
-//             </div>
-//         </div>
-
-//     )
-// }
-
-// export default FirstPage
 
 import heroImage from "../assets/images/hero image.png";
 
