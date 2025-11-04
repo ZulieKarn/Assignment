@@ -1,71 +1,7 @@
-// import React from 'react'
-// // import { useNavigate } from 'react-router-dom';
-// import { useNavigate } from 'react-router-dom'
-
-// const Navbar = () => {
-//     const navigate = useNavigate();
-
-//     const handleLoginClick = () => {
-//         navigate('/login');
-//     };
-//     const email = localStorage.getItem('email');
-//     const password = localStorage.getItem('password');
-//     const handleLogOut = () => {
-//         localStorage.removeItem('email');
-//         localStorage.removeItem('password');
-//         navigate('/login');
-//     }
-//     return (
-//         <div className='py-8 px-10'>
-//             <div className='flex justify-between'>
-//                 <div>
-//                     <span className='font-semibold text-[#4E42D9] text-[30px]'>Awwww</span>
-//                     <span className='font-semibold text-[30px]' >some</span>
-//                 </div>
-//                 <div className='flex flex-col gap-1 justify-center cursor-pointer hidden '>
-//                     <div className='border-2 w-[18px] bg-[#000000]'></div>
-//                     <div className='border-2 w-[18px] bg-[#000000]'></div>
-//                     <div className='border-2 w-[18px] bg-[#000000]'></div>
-//                 </div>
-//                 <div className='flex gap-4'>
-//                     <div className='text-[24px] font-semibold cursor-pointer'
-//                        onClick={() => navigate('/')}
-//                     >Home</div>
-//                     <div className='text-[24px] font-semibold cursor-pointer'
-//                         onClick={() => navigate('/dashboard')}
-//                     >Dashboard</div>
-//                     <div className='text-[24px] font-semibold cursor-pointer'
-//                         onClick={() => navigate('/userTable')}
-//                     >UserTable</div>
-//                     <div className='text-[24px] font-semibold cursor-pointer'
-//                         onClick={() => navigate('/chartPage')}
-//                     >Chart Page</div>
-//                     {
-//                         email && password && <div className='text-[24px] font-semibold cursor-pointer'
-//                             onClick={() => navigate('/profile')}
-//                         >Profile Page</div>
-//                     }
-
-//                     <div className='text-[24px] font-semibold cursor-pointer'
-//                         onClick={handleLogOut}
-//                     >LogOut</div>
 
 
-//                     <div>
-//                         <button className='text-[16px] font-semibold bg-[#4E42D9] text-[#FFFFFF] w-[126px] h-[50px] rounded cursor-pointer'
-//                             onClick={handleLoginClick}
-//                         >Login Page</button>
-//                     </div>
-//                 </div>
-//             </div>
-//         </div>
-//     )
-// }
 
-// export default Navbar
-
-
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 const Navbar = () => {

@@ -1,37 +1,7 @@
 
 
-// import React, { useEffect, useState } from 'react';
-// import { Card, Col, Row } from 'antd';
-// import axios from 'axios';
 
-// const Dashboard = () => {
-//     const [data, setData] = useState<any[]>([]);
-
-//     useEffect(() => {
-//         axios.get("https://jsonplaceholder.typicode.com/posts")
-//             .then((response) => setData(response.data))
-//             .catch((err) => console.error(err));
-//     }, []);
-
-//     return (
-//         <div className="p-5">
-//             <Row gutter={[16, 16]}>
-//                 {data?.map((post) => (
-//                     <Col xs={24} sm={12} md={8} lg={6} key={post.id}>
-//                         <Card title={post.title} bordered>
-//                             <p>{post.body}</p>
-//                         </Card>
-//                     </Col>
-//                 ))}
-//             </Row>
-//         </div>
-//     );
-// };
-
-// export default Dashboard;
-
-
-import React, { useEffect, useState } from 'react';
+import  { useEffect, useState } from 'react';
 import { Card, Col, Row } from 'antd';
 import axios from 'axios';
 
